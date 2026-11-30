@@ -1,0 +1,26 @@
+[
+  {
+    "model": "users.payment",
+    "pk": 1,
+    "fields": {
+      "user": 1,
+      "payment_date": "2026-11-30T12:00:00Z",
+      "course": 2,
+      "lesson": null,
+      "amount": "5000.00",
+      "payment_method": "cash"
+    }
+  },
+  {
+    "model": "users.payment",
+    "pk": 2,
+    "fields": {
+      "user": 1,
+      "payment_date": "2026-11-29T10:00:00Z",
+      "course": null,
+      "lesson": 1,
+      "amount": "2000.00",
+      "payment_method": "transfer"
+    }
+  }
+]
