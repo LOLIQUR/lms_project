@@ -1,0 +1,11 @@
+Текущая кодовая страница: 1251
+[
+{
+  "model": "auth.group",
+  "pk": 1,
+  "fields": {
+    "name": "moderators",
+    "permissions": []
+  }
+}
+]
